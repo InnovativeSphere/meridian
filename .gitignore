@@ -1,0 +1,35 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables (contains secrets)
+.env
+
+# Real config (generated from example)
+config.py
+
+# Raw data (large, and some survey data shouldn't be casually redistributed)
+raw_data/
+
+# Trained models (regenerable from code)
+models/*.pkl
+
+# Generated reports
+generated_reports/
+
+# Logs
+logs/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
